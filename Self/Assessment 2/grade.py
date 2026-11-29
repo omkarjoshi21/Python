@@ -1,13 +1,13 @@
 def calculate(marks):
-    if marks>=95:
+    if 90<=marks<=100:
         return "A+"
-    elif marks>=85:
+    elif 80<=marks<=89:
         return "A"
-    elif marks>=75:
+    elif 70<=marks<=79:
         return "B"
-    elif marks>=55:
+    elif 60<=marks<=69:
         return "C"
-    elif marks>=45:
+    elif 40<=marks<=59:
         return "D"
-    elif marks>=35:
+    elif marks<40:
         return "Fail"
