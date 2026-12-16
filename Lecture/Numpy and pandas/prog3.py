@@ -38,7 +38,19 @@ print(c)
 d=np.linspace(10,100,10)
 print(d)
 
+# Create a NumPy array containing only the value 50.
+# Then check:
+# 1. Its value.
+# 2. Its number of dimensions.
+# 3. Its data type.
 e=np.array(50)
 print(e)
 print(e.ndim)
 print(e.dtype)
+
+# Create an array containing:
+# [25, 36, 49, 64]
+# Use np.sqrt() to calculate the square root of every element and print the result.
+arr=np.array([25,36,49,64])
+r=np.sqrt(arr)
+print(r)
