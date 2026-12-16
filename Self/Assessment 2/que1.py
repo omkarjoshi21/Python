@@ -26,7 +26,7 @@ class Student:
             marks=int(input("Enter Student Marks :"))
             if 0<=marks<=100:
                 self.marks=marks
-                # print("Student Marks :",marks)
+                print("Student Marks :",marks)
             else:
                 print("Invalid Marks. Enter marks between 0 to 100")
                   
