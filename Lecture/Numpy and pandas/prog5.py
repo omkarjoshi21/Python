@@ -6,3 +6,6 @@ b = np.array([5, 6, 7, 8])
 print("Addition:", a + b)
 print("Subtraction:", b - a)
 print("Multiplication:", a * b)
+
+print("Sum of a:", np.sum(a))
+print("Mean of a:", np.mean(a))
