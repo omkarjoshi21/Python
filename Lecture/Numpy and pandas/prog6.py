@@ -2,3 +2,6 @@
 
 mat = np.array([[1, 2, 3], [4, 5, 6]])
 print("Matrix:\n", mat)
+
+print("Transpose:\n", mat.T)
+print("Flattened:", mat.flatten())
