@@ -9,3 +9,6 @@ print("Multiplication:", a * b)
 
 print("Sum of a:", np.sum(a))
 print("Mean of a:", np.mean(a))
+
+print("Min of b:", np.min(b))
+print("Max of b:", np.max(b))
